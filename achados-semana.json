@@ -1,0 +1,115 @@
+{
+ "gerado": "2026-12-11",
+ "achados": [
+  {
+   "codigo": "A011",
+   "nome": "body com gola bordada",
+   "etapa": "0-3 meses",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly0d61dze7y737",
+   "preco": 24.26,
+   "a_partir": false,
+   "desconto": 51,
+   "conferido": "2026-12-11",
+   "link": "https://s.shopee.com.br/2VtyXekcp6",
+   "porque": "body de recém-nascido com gola bordada",
+   "combina": []
+  },
+  {
+   "codigo": "A010",
+   "nome": "cueiro flanelado kit 3",
+   "etapa": "0-3 meses",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rccc-ltfis1v4rhn523",
+   "preco": 18.99,
+   "a_partir": false,
+   "desconto": 41,
+   "conferido": "2026-12-11",
+   "link": "https://s.shopee.com.br/7VIeUrnBWz",
+   "porque": "3 cueiros flanelados estampados, de 80 x 50 cm",
+   "combina": []
+  },
+  {
+   "codigo": "A009",
+   "nome": "bolsa de higiene 13 peças",
+   "etapa": "0-3 meses",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjyitwozk7428c",
+   "preco": 31.99,
+   "a_partir": false,
+   "desconto": 46,
+   "conferido": "2026-12-11",
+   "link": "https://s.shopee.com.br/W8uA0rQmJ",
+   "porque": "bolsa com 13 peças de cuidado, com termômetro, escova e cortador",
+   "combina": []
+  },
+  {
+   "codigo": "A008",
+   "nome": "kit higiene 5 peças",
+   "etapa": "0-3 meses",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82604-mjeewbhlfsp367",
+   "preco": 16.99,
+   "a_partir": false,
+   "desconto": 72,
+   "conferido": "2026-12-11",
+   "link": "https://s.shopee.com.br/3VmVjXfGKO",
+   "porque": "escova, pente, tesoura e cortador num kit só",
+   "combina": []
+  },
+  {
+   "codigo": "A007",
+   "nome": "kit 3 sutiãs de amamentação",
+   "etapa": "para a mãe",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mtjmffjesl4w4e",
+   "preco": 78.9,
+   "a_partir": true,
+   "desconto": 39,
+   "conferido": "2026-12-11",
+   "link": "https://s.shopee.com.br/3g5vmQUUbZ",
+   "porque": "kit com 3, reforçado e com bojo removível, em cores neutras",
+   "combina": []
+  },
+  {
+   "codigo": "A006",
+   "nome": "tapete de água sensorial",
+   "etapa": "bebê",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mu0tah3mf0u8b9",
+   "preco": 17.6,
+   "a_partir": true,
+   "desconto": 63,
+   "conferido": "2026-12-11",
+   "link": "https://s.shopee.com.br/60TqYjLLLn",
+   "porque": "inflável com água dentro: o bebê bate a mão e as figuras se mexem. Sempre com um adulto do lado",
+   "combina": []
+  },
+  {
+   "codigo": "A005",
+   "nome": "toalha com capuz",
+   "etapa": "0-3 meses",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mmc0d7vaa32f2d",
+   "preco": 20.99,
+   "a_partir": false,
+   "desconto": 48,
+   "conferido": "2026-12-11",
+   "link": "https://s.shopee.com.br/1gKrOmbMrX",
+   "porque": "o capuz cobre a cabeça na saída do banho, e o bichinho bordado deixa a hora do banho mais leve",
+   "combina": [
+    "A001"
+   ],
+   "link_junto": "https://s.shopee.com.br/7pvUqS4f7s"
+  },
+  {
+   "codigo": "A001",
+   "nome": "banheira 20 litros",
+   "etapa": "0-3 meses",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztv-mkpp5sdqk4xscb",
+   "preco": 28.89,
+   "a_partir": false,
+   "desconto": 17,
+   "conferido": "2026-12-11",
+   "link": "https://s.shopee.com.br/5VXa4BD8mn",
+   "porque": "formato anatômico, 20 litros e resistente",
+   "combina": [
+    "A005"
+   ],
+   "link_junto": "https://s.shopee.com.br/AKcpp4uKwa"
+  }
+ ]
+}
