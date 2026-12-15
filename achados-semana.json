@@ -1,6 +1,19 @@
 {
- "gerado": "2026-12-14",
+ "gerado": "2026-12-15",
  "achados": [
+  {
+   "codigo": "A073",
+   "nome": "kit saquinhos maternidade com zíper",
+   "etapa": "grávida",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mv7jtuziphq83b",
+   "preco": 11.99,
+   "a_partir": true,
+   "desconto": 50,
+   "conferido": "2026-12-15",
+   "link": "https://s.shopee.com.br/7KzKc4tQR1",
+   "porque": "saquinhos impermeáveis com zíper para organizar a mala e a bolsa",
+   "combina": []
+  },
   {
    "codigo": "A092",
    "nome": "camisola de amamentação com renda",
@@ -246,19 +259,6 @@
    "conferido": "2026-12-14",
    "link": "https://s.shopee.com.br/7fc9qXiPXw",
    "porque": "legging flare para gestante, de cós alto e com proteção UV",
-   "combina": []
-  },
-  {
-   "codigo": "A073",
-   "nome": "kit saquinhos maternidade com zíper",
-   "etapa": "grávida",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mv7jtuziphq83b",
-   "preco": 11.99,
-   "a_partir": true,
-   "desconto": 50,
-   "conferido": "2026-12-14",
-   "link": "https://s.shopee.com.br/2Vu3h41fzG",
-   "porque": "saquinhos impermeáveis com zíper para organizar a mala e a bolsa",
    "combina": []
   },
   {
