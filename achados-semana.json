@@ -2,6 +2,19 @@
  "gerado": "2026-12-21",
  "achados": [
   {
+   "codigo": "A235",
+   "nome": "kit massinha, moldes e bolhas",
+   "etapa": "criança",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mt5ckzbrhzba10",
+   "preco": 26.99,
+   "a_partir": true,
+   "desconto": 27,
+   "conferido": "2026-12-21",
+   "link": "https://s.shopee.com.br/4qI9o6Hae1",
+   "porque": "massinha de modelar, moldes e bolhas de sabão para lembrancinha",
+   "combina": []
+  },
+  {
    "codigo": "A234",
    "nome": "body modelador de amamentação",
    "etapa": "para a mãe",
@@ -64,19 +77,6 @@
    "conferido": "2026-12-21",
    "link": "https://s.shopee.com.br/AKd6LsrwcH",
    "porque": "balde com 104 blocos de montar",
-   "combina": []
-  },
-  {
-   "codigo": "A229",
-   "nome": "casinha 3D de montar",
-   "etapa": "criança",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82587-msa0x0olwl4yf4",
-   "preco": 13.99,
-   "a_partir": true,
-   "desconto": 65,
-   "conferido": "2026-12-21",
-   "link": "https://s.shopee.com.br/6fjnzA5QkY",
-   "porque": "quebra-cabeça 3D de casinha em miniatura para montar",
    "combina": []
   },
   {
